@@ -1,0 +1,15 @@
+node_modules/
+.env
+backend/kopi.db
+backend/*.db
+.DS_Store
+*.apk
+*.aab
+*.framework
+*.app
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
