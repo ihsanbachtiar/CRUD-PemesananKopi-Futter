@@ -39,7 +39,7 @@ class OrderDetailsScreen extends StatelessWidget {
               } catch (e) {
                 if (context.mounted) {
                   ScaffoldMessenger.of(context).showSnackBar(
-                    SnackBar(content: Text('Failed to delete: \$e')),
+                    SnackBar(content: Text('Failed to delete: $e')),
                   );
                 }
               }
@@ -122,7 +122,7 @@ class OrderDetailsScreen extends StatelessWidget {
                   ),
                   const SizedBox(height: 8),
                   Text(
-                    'Order #\${order.id}',
+                    'Order #${order.id}',
                     style: Theme.of(context).textTheme.bodyMedium,
                   ),
                   const SizedBox(height: 24),
@@ -139,7 +139,7 @@ class OrderDetailsScreen extends StatelessWidget {
                   _buildDetailRow(
                     context,
                     'Quantity',
-                    '\${order.quantity} Cups',
+                    '${order.quantity} Cups',
                     Icons.shopping_bag_outlined,
                   ),
                   const SizedBox(height: 16),

@@ -114,7 +114,7 @@ class _HomeScreenState extends State<HomeScreen> {
                     ),
                     const SizedBox(height: 4),
                     Text(
-                      '\${order.quantity}x \${order.coffeeType}',
+                      '${order.quantity}x ${order.coffeeType}',
                       style: Theme.of(context).textTheme.bodyMedium,
                     ),
                   ],

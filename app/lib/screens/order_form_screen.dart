@@ -96,7 +96,7 @@ class _OrderFormScreenState extends State<OrderFormScreen> {
         if (mounted) {
           ScaffoldMessenger.of(context).showSnackBar(
             SnackBar(
-              content: Text('Error: \$e'),
+              content: Text('Error: $e'),
               backgroundColor: Colors.redAccent,
             ),
           );
@@ -204,7 +204,7 @@ class _OrderFormScreenState extends State<OrderFormScreen> {
                                     horizontal: 16.0,
                                   ),
                                   child: Text(
-                                    '\$_quantity',
+                                    '$_quantity',
                                     style: Theme.of(
                                       context,
                                     ).textTheme.titleLarge,

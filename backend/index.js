@@ -26,6 +26,11 @@ const db = new sqlite3.Database('./kopi.db', (err) => {
 
 // REST ENDPOINTS
 
+// 0. Root endpoint
+app.get('/', (req, res) => {
+    res.send('☕ Pesan Kopi API is running! Access endpoints at /api/orders');
+});
+
 // 1. GET all orders
 app.get('/api/orders', (req, res) => {
     db.all("SELECT * FROM orders ORDER BY id DESC", [], (err, rows) => {
